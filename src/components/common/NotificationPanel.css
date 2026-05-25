@@ -1,0 +1,43 @@
+/* Notification Panel Styles */
+
+.notification-panel-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.notification-panel-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.notification-panel-scrollbar::-webkit-scrollbar-thumb {
+  background: #0E7C6E;
+  border-radius: 3px;
+}
+
+.notification-panel-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #0a5a4f;
+}
+
+/* Animation for notification badge */
+@keyframes notificationBadgePulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.notification-badge {
+  animation: notificationBadgePulse 2s infinite;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .notification-panel {
+    width: 90vw;
+    max-width: 300px;
+  }
+}

@@ -1,0 +1,351 @@
+/* GuideScheduleModal.css */
+
+.guide-schedule-modal {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 700px;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.guide-schedule-modal .modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  flex-shrink: 0;
+}
+
+.guide-schedule-modal .modal-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: #0B1C3D;
+}
+
+.guide-schedule-modal .close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #999;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.guide-schedule-modal .close-btn:hover {
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* Modal Content */
+.modal-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+/* Add Schedule Button */
+.btn-add-schedule {
+  width: 100%;
+  padding: 12px 16px;
+  background: #0E7C6E;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-bottom: 20px;
+}
+
+.btn-add-schedule:hover {
+  background: #0a5f54;
+  transform: translateY(-2px);
+}
+
+/* Add Schedule Form */
+.add-schedule-section {
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.add-schedule-section h3 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0B1C3D;
+}
+
+.add-schedule-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.add-schedule-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-schedule-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 13px;
+  color: #0B1C3D;
+}
+
+.add-schedule-form input,
+.add-schedule-form select,
+.add-schedule-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.add-schedule-form input:focus,
+.add-schedule-form select:focus,
+.add-schedule-form textarea:focus {
+  outline: none;
+  border-color: #0E7C6E;
+  box-shadow: 0 0 0 3px rgba(14, 124, 110, 0.1);
+}
+
+.add-schedule-form input.error,
+.add-schedule-form select.error {
+  border-color: #f44336;
+  background: #ffebee;
+}
+
+.error-text {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #f44336;
+  font-weight: 500;
+}
+
+.btn-add-schedule {
+  padding: 12px 16px;
+  background: #0E7C6E;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-add-schedule:hover:not(:disabled) {
+  background: #0a5f54;
+  transform: translateY(-2px);
+}
+
+.btn-add-schedule:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Add Schedule Form */
+.add-schedule-form {
+  background: #f8f9fa;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+}
+
+/* Schedules List */
+.schedules-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.loading-state,
+.empty-state {
+  padding: 40px 20px;
+  text-align: center;
+  color: #999;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+/* Schedule Card */
+.schedule-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 14px;
+  transition: all 0.2s;
+}
+
+.schedule-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.schedule-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.tour-info {
+  flex: 1;
+}
+
+.tour-title {
+  font-weight: 700;
+  color: #0B1C3D;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.tour-id {
+  font-size: 12px;
+  color: #999;
+}
+
+.schedule-details {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.date-range {
+  font-weight: 500;
+  color: #555;
+  font-size: 12px;
+}
+
+.schedule-days {
+  font-size: 12px;
+  color: #999;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  color: white;
+  white-space: nowrap;
+}
+
+.schedule-notes {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 10px;
+  padding: 8px;
+  background: #f9f9f9;
+  border-radius: 4px;
+  border-left: 3px solid #0E7C6E;
+}
+
+.btn-delete-schedule {
+  width: 100%;
+  padding: 8px;
+  background: #ffebee;
+  color: #f44336;
+  border: 1px solid #ef9a9a;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-delete-schedule:hover:not(:disabled) {
+  background: #f44336;
+  color: white;
+  border-color: #f44336;
+}
+
+.btn-delete-schedule:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Modal Footer */
+.modal-footer {
+  padding: 16px 20px;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.btn-close {
+  padding: 10px 20px;
+  background: #f5f5f5;
+  color: #333;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-close:hover {
+  background: #e0e0e0;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .guide-schedule-modal {
+    width: 95%;
+    max-height: 90vh;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .schedule-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
